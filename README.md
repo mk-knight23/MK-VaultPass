@@ -1,3 +1,5 @@
+![MK-VaultPass — project banner](assets/banner.svg)
+
 # MK VaultPass
 
 A local-first toolkit for generating passwords, passphrases, PINs, tokens, and recovery codes — every secret is made in your browser and never leaves it.
